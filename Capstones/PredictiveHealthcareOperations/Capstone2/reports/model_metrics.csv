@@ -1,1 +1,6 @@
-
+Model,Dataset,MAE,RMSE,R2,Selected,Parameters,Features,Train_Rows,Validation_Rows,Test_Rows,Target
+Dummy Regressor (median baseline),Validation,1623.9090,2405.2820,-0.1700,No,strategy=median,88,6087,1302,1306,DIS_TOT_NEXT_QTR
+Ridge Regression,Validation,85.0740,194.4500,0.9920,Yes,alpha=1.0,88,6087,1302,1306,DIS_TOT_NEXT_QTR
+HistGradientBoosting,Validation,86.0690,198.8320,0.9920,No,max_iter=250; learning_rate=0.05; max_leaf_nodes=31; l2_regularization=1.0; random_state=42,88,6087,1302,1306,DIS_TOT_NEXT_QTR
+Random Forest,Validation,86.4170,198.3000,0.9920,No,n_estimators=200; max_depth=10; min_samples_leaf=2; random_state=42; n_jobs=-1,88,6087,1302,1306,DIS_TOT_NEXT_QTR
+Ridge Regression (final refit),Test,79.6000,158.8850,0.9953,Final model,alpha=1.0; fitted on combined training + validation data,88,7389,0,1306,DIS_TOT_NEXT_QTR
