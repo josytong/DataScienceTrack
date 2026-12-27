@@ -11,13 +11,11 @@ The dataset covers quarterly hospital information from **2021 Q1 through 2026 Q1
 ```text
 Capstone2/
 ├── data/
-│   ├── raw/
-│   │   └── HCAI quarterly CSV files
 │   └── processed/
 │       └── hcai_hospital_data_clean.csv
 ├── docs/
-│   ├── Capstone2_Proposal.docx
-│   └── Capstone2_Final_Project_Report.pdf
+│   ├── Capstone2_Final_Project_Report.pdf
+│   └── Capstone2_Proposal.docx
 ├── notebooks/
 │   ├── 01_data_acquisition_and_understanding.ipynb
 │   ├── 02_data_wrangling.ipynb
@@ -26,6 +24,18 @@ Capstone2/
 │   └── 05_modeling.ipynb
 ├── reports/
 │   ├── figures/
+│   │   ├── discharge_distribution.png
+│   │   ├── bed_capacity_vs_discharges.png
+│   │   ├── correlation_heatmap.png
+│   │   ├── validation_model_comparison.png
+│   │   ├── permutation_feature_importance.png
+│   │   ├── residual_distribution.png
+│   │   └── actual_vs_predicted.png
+│   └── modeling/
+│       ├── validation_model_comparison.csv
+│       ├── final_test_metrics.csv
+│       ├── test_predictions_and_residuals.csv
+│       └── permutation_feature_importance.csv
 │   └── model_metrics.csv
 ├── slides/
 │   └── Capstone2_Final_Presentation.pptx
